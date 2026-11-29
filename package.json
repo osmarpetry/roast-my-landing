@@ -69,7 +69,7 @@
     "storybook": "^10.6.9",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vitest": "^5.1.2",
     "wait-on": "^9.5.1"
   }
